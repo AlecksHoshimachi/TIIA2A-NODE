@@ -1,15 +1,21 @@
-import { Tabla, Tabla1 } from "../models/maestrosDespedidos.model.js";
+import { Tabla, Tabla1 } from "../models/maestrosDespedidos.models.js";
 
-Tabla.Create({
-    name = "Eliza",
-    apepat = "Gamiño",
-    age = 78,
-    wage = 100,
-    subject = "Programacion"
+Tabla.create({
+    name : "Eliza",
+    apepat : "Gamiño",
+    age : 78,
+    wage : 100,
+    subject : "Programacion"
 })
 
-Tabla1.Create({
-    name = "Ele",
-    apepat = "Azar",
-    grade = 10
+Tabla1.create({
+    name : "Ele",
+    apepat : "Azar",
+    grade : 10
+})
+
+
+// Mandar a llamar al controlador en app.js
+export const test = (() => {
+    console.log("Funciona de puta madre el controlador")
 })
